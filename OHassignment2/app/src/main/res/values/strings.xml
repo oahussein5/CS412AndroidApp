@@ -8,4 +8,6 @@
         5. Protecting user data and keeping the app secure\n\n
         6. Optimizing performance on low-memory or low-end devices
     </string>
+    <string name="mse412_label">view mobile software engineering challenges</string>
+    <string name="mse412_desc">Allows the app to open the screen listing mobile software engineering challenges.</string>
 </resources>

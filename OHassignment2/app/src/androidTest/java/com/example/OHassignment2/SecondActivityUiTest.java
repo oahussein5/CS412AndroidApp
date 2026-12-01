@@ -16,7 +16,7 @@ import org.junit.runner.RunWith;
 @RunWith(AndroidJUnit4.class)
 public class SecondActivityUiTest {
 
-    private static final String APP_PACKAGE = "com.example.OHassignment2";
+    private static final String APP_PACKAGE = "com.example.cs412androidapp";
     private static final String APP_LABEL = "CS412AndroidApp";
     private static final long TIMEOUT = 5000;
 

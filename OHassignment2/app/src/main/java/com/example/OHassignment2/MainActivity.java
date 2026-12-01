@@ -28,6 +28,7 @@ public class MainActivity extends AppCompatActivity {
 
     private MyService myService;
     private boolean isBound = false;
+    private static final int MSE412_PERMISSION_REQUEST_CODE = 200;
 
     private final ServiceConnection serviceConnection = new ServiceConnection() {
         @Override
@@ -106,6 +107,15 @@ public class MainActivity extends AppCompatActivity {
         Button btnViewImage = findViewById(R.id.btnViewImage);
         btnViewImage.setOnClickListener(v ->
                 startActivity(new Intent(MainActivity.this, ThirdActivity.class)));
+
+        if (ContextCompat.checkSelfPermission(this, "com.example.cs412androidapp.MSE412")
+                != PackageManager.PERMISSION_GRANTED) {
+            ActivityCompat.requestPermissions(
+                    this,
+                    new String[]{"com.example.cs412androidapp.MSE412"},
+                    MSE412_PERMISSION_REQUEST_CODE
+            );
+        }
     }
 
     @Override
